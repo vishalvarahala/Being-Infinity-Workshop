@@ -1,0 +1,22 @@
+{
+  "name": "being-infinity-workshop",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/vishalvarahala/Being-Infinity-Workshop.git"
+  },
+  "keywords": [],
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/vishalvarahala/Being-Infinity-Workshop/issues"
+  },
+  "homepage": "https://github.com/vishalvarahala/Being-Infinity-Workshop#readme",
+  "dependencies": {
+    "express": "^5.3.0"
+  }
+}
