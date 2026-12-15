@@ -5,9 +5,6 @@ app.listen(Port,function(){
     console.log("Server is Running on Port: http://localhost:"+Port)
 })
 app.use(express.static('frontend'));
-app.get("/",(req, res) => {
-  res.sendFile('frontend/profile.html',{ root: __dirname})
-})
 
 
 
