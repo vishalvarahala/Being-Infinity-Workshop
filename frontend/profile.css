@@ -1,3 +1,43 @@
+.container{
+    border: 2px solid black;
+    margin-top: 100px;
+    margin-left: 531px;
+    margin-right: 515px;
+    text-align: center;
+    border-radius: 20px;
+    overflow: hidden;
+    background-color: beige;
+}
 img{
-    border: 20px solid black;
+    width: 300px;
+
+}
+.b1{
+    padding: 7px;
+    padding-left: 45px;
+    padding-right: 45px;
+    border-radius: 15px;
+    margin: 5px;
+    border: 1px solid black;
+    
+    
+}
+.b2{
+    padding: 7px;
+    padding-left: 25px;
+    padding-right: 25px;
+    border-radius: 15px;
+    margin: 10px;
+    border: 1px solid black;
+}
+button:hover{
+    background-color: antiquewhite;
+    cursor: pointer;
+}
+.name{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: medium;
+}
+body{
+    background-color: bisque;
 }
